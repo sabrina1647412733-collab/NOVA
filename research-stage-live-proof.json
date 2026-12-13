@@ -1,0 +1,118 @@
+{
+  "real_network": true,
+  "model_calls": 0,
+  "results": [
+    {
+      "trigger": "manual",
+      "status": "completed",
+      "report_id": 1,
+      "mode": "sources",
+      "sources": [
+        {
+          "name": "OpenAI 官方新闻",
+          "kind": "rss",
+          "url": "https://openai.com/news/rss.xml",
+          "checked_at": "2026-11-08T20:54:52.745432+00:00",
+          "status": "ok",
+          "count": 200,
+          "error_code": null,
+          "detail": "已获取来源内容"
+        },
+        {
+          "name": "Godot 官方新闻",
+          "kind": "rss",
+          "url": "https://godotengine.org/rss.xml",
+          "checked_at": "2026-11-08T20:54:53.451487+00:00",
+          "status": "ok",
+          "count": 15,
+          "error_code": null,
+          "detail": "已获取来源内容"
+        }
+      ],
+      "items": [
+        {
+          "title": "Godot Showcase - Sovereign Tower",
+          "url": "https://godotengine.org/article/godot-showcase-sovereign-tower/",
+          "published_at": "2026-11-06T14:00:00+00:00"
+        },
+        {
+          "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
+          "url": "https://openai.com/index/partnering-with-hacktron",
+          "published_at": "2026-11-06T08:00:00+00:00"
+        },
+        {
+          "title": "Measuring how AI agents handle everyday wet-lab science",
+          "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
+          "published_at": "2026-11-06T00:00:00+00:00"
+        },
+        {
+          "title": "Cult.fit builds operational muscle with Codex",
+          "url": "https://openai.com/index/cultfit-builds-with-codex",
+          "published_at": "2026-11-05T20:00:00+00:00"
+        },
+        {
+          "title": "Australian universities are creating AI-native graduates",
+          "url": "https://openai.com/index/australian-universities-ai-native-graduates",
+          "published_at": "2026-11-05T17:00:00+00:00"
+        }
+      ],
+      "notification_count": 1
+    },
+    {
+      "trigger": "schedule",
+      "status": "completed",
+      "report_id": 2,
+      "mode": "sources",
+      "sources": [
+        {
+          "name": "OpenAI 官方新闻",
+          "kind": "rss",
+          "url": "https://openai.com/news/rss.xml",
+          "checked_at": "2026-11-08T20:55:02.734391+00:00",
+          "status": "ok",
+          "count": 200,
+          "error_code": null,
+          "detail": "已获取来源内容"
+        },
+        {
+          "name": "Godot 官方新闻",
+          "kind": "rss",
+          "url": "https://godotengine.org/rss.xml",
+          "checked_at": "2026-11-08T20:55:03.191228+00:00",
+          "status": "ok",
+          "count": 15,
+          "error_code": null,
+          "detail": "已获取来源内容"
+        }
+      ],
+      "items": [
+        {
+          "title": "Godot Showcase - Sovereign Tower",
+          "url": "https://godotengine.org/article/godot-showcase-sovereign-tower/",
+          "published_at": "2026-11-06T14:00:00+00:00"
+        },
+        {
+          "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
+          "url": "https://openai.com/index/partnering-with-hacktron",
+          "published_at": "2026-11-06T08:00:00+00:00"
+        },
+        {
+          "title": "Measuring how AI agents handle everyday wet-lab science",
+          "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
+          "published_at": "2026-11-06T00:00:00+00:00"
+        },
+        {
+          "title": "Cult.fit builds operational muscle with Codex",
+          "url": "https://openai.com/index/cultfit-builds-with-codex",
+          "published_at": "2026-11-05T20:00:00+00:00"
+        },
+        {
+          "title": "Australian universities are creating AI-native graduates",
+          "url": "https://openai.com/index/australian-universities-ai-native-graduates",
+          "published_at": "2026-11-05T17:00:00+00:00"
+        }
+      ],
+      "notification_count": 1
+    }
+  ]
+}
