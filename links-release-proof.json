@@ -1,0 +1,19 @@
+{
+  "version": "0.4.0",
+  "migration": "0004",
+  "original_20_tables_unchanged": true,
+  "software_catalog": [
+    "wechat",
+    "qq",
+    "douyin"
+  ],
+  "production_test_messages": 0,
+  "backup": "C:\\NOVA\\backups\\release-v04-20261109-154359",
+  "frontend_js": "index-0a9WcwHG.js",
+  "backend_tests": 82,
+  "frontend_tests": 2,
+  "staging_api_flow_verified": true,
+  "real_vendor_test": "deferred_by_user",
+  "live_capture": false,
+  "automatic_streak_sending": false
+}

@@ -1,0 +1,1 @@
+﻿{"version": "0.5.2", "migration": "0006", "selected_peer_health": [[4, "2026-11-09T12:48:10.362506+00:00", "2026-11-09T12:43:34.739070+00:00"], [27, "2026-11-09T12:48:10.362506+00:00", "2026-11-09T12:43:34.775755+00:00"]], "message_modes": [["wechat_db", "pending", "normal", 1], ["wechat_db", "rules", "normal", 96]], "incoming_nonself": 51, "positions_published": 366}

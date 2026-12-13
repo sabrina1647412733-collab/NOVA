@@ -1,0 +1,31 @@
+{
+    admin 127.0.0.1:2019
+    default_sni 47.114.60.34
+    auto_https disable_redirects
+    log {
+        output file C:/NOVA/logs/caddy.log {
+            roll_size 5MiB
+            roll_keep 3
+        }
+    }
+    storage file_system {
+        root C:/NOVA/caddy-state
+    }
+}
+
+https://47.114.60.34 {
+    tls {
+        issuer acme {
+            dir https://acme-v02.api.letsencrypt.org/directory
+            profile shortlived
+            disable_http_challenge
+        }
+    }
+    request_body {
+        max_size 3MB
+    }
+    header Strict-Transport-Security "max-age=31536000"
+    reverse_proxy 127.0.0.1:8765 {
+        flush_interval -1
+    }
+}
